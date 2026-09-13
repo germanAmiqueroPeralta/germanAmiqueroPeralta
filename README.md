@@ -31,14 +31,6 @@
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=germanAmiqueroPeralta&show_icons=true&theme=radical" alt="Estadísticas de GitHub"/>
-</div>
-
----
-
 ## 💼 Mis Proyectos
 
 ### 🔹 Sistema de Gestión Académica
