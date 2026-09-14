@@ -1,6 +1,6 @@
 <div align="center">
 
-  # ¡Hola! Soy Germán Amiquero Peralta 👋
+  # ¡Hola! Soy Germán Amiquero Peralta 
 
   ### Desarrollador de Software | Estudiante | Entusiasta de la tecnología
 
