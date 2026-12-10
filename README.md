@@ -1,6 +1,8 @@
 <div align="center">
-https://githubcard.com/germanAmiqueroPeralta.svg?d=yEH4yYSAxGc8
+
+  
   # ¡Hola! Soy Germán Amiquero Peralta 
+  https://githubcard.com/germanAmiqueroPeralta.svg?d=yEH4yYSAxGc8 
 
   ### Desarrollador de Software | Estudiante | Entusiasta de la tecnología
 
