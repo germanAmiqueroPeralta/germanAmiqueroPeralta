@@ -2,8 +2,8 @@
 
   
   # ¡Hola! Soy Germán Amiquero Peralta 
-  https://githubcard.com/germanAmiqueroPeralta.svg?d=yEH4yYSAxGc8 
-
+  https://githubcard.com/germanAmiqueroPeralta.svg?d=SvLepBYoRWim 
+  
   ### Desarrollador de Software | Estudiante | Entusiasta de la tecnología
 
   ![Perfil Views](https://komarev.com/ghpvc/?username=germanAmiqueroPeralta&color=blueviolet)
